@@ -86,8 +86,8 @@ export default function About() {
                   It’s financial literacy delivered through freedom, choice, and fun.
                 </p>
              </div>
-             <div className="order-1 md:order-2 relative h-64 md:h-full min-h-[300px] rounded-2xl overflow-hidden bg-muted/30 flex items-center justify-center">
-                <Image src="/assets/images/logo.svg" alt="Rotafair" width={200} height={200} className="opacity-20 grayscale" />
+             <div className="order-1 md:order-2 relative h-64 md:h-full min-h-[300px] rounded-2xl overflow-hidden bg-muted/30">
+                <Image src="/fair.png" alt="Rotafair" fill className="object-cover" />
              </div>
           </div>
         </motion.div>
